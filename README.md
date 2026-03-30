@@ -109,3 +109,7 @@ k6 run --out web-dashboard tests/main-test.js
 Abre el navegador en `http://localhost:5665` para ver las métricas en tiempo real.
 
 ---
+
+## Notas Adicionales
+
+El archivo `InformeResultados.md` contiene el análisis correspondiente a las gráficas dadas en el ejercicio 2 de K6.
